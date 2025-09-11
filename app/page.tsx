@@ -101,7 +101,7 @@ export default function PaymentPopup() {
               disabled={isExpired}
               onClick={() => {
                 if (!isExpired) {
-                  window.open("https://ze-felipe-privacy.vercel.app/", "_blank")
+                  window.open("http://privacyze.vercel.app/", "_blank")
                 }
               }}
               className={`w-full py-4 text-lg font-bold rounded-xl transition-all duration-200 ${
